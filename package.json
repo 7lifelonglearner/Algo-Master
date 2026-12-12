@@ -1,0 +1,11 @@
+{
+  "name": "algo-master",
+  "private": true,
+  "type": "module",
+  "description": "Apprendre l’algorithmique de Novice à Diamant : application web statique, sans dépendance.",
+  "scripts": {
+    "test": "node --test tests/engine.test.mjs tests/content.test.mjs tests/slow.test.mjs tests/sw.test.mjs",
+    "sw": "node tools/gen-sw.mjs",
+    "serve": "python3 -m http.server 8765"
+  }
+}
