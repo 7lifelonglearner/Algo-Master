@@ -2,7 +2,7 @@
 
 Apprendre l’algorithmique de **Novice à Diamant**, en pseudo-code français, directement dans le navigateur.
 
-**Ouvrir l’application : https://7lifelonglearner.github.io/algo-master/**
+**Ouvrir l’application : https://7lifelonglearner.github.io/Algo-Master/**
 
 ## Ce que contient l’application
 
